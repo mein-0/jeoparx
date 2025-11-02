@@ -1,0 +1,3 @@
+# minimal deps; pure python
+# add `pefile` or `lief` later for binary analysis
+requests
